@@ -10,7 +10,6 @@ six months of post-launch reports.
 
 ## Deliverable
 - [`rmp_summary_velnorix.md`](./rmp_summary_velnorix.md) — the RMP summary, all five parts.
-- [`rmp_summary_velnorix.pdf`](./rmp_summary_velnorix.pdf) — PDF export of the same document.
 
 ## Structure
 | Part | Content |
