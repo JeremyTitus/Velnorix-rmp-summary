@@ -1,6 +1,6 @@
 # Risk Management Plan Summary: Velnorix
 
-**Pharmacovigilance Task 6: Risk Management Plan (RMP)**
+**Pharmacovigilance: Risk Management Plan (RMP)**
 **Analyst:** Jeremy Samuel Titus
 **Product:** Velnorix 50 mg tablets
 **Marketing authorisation holder:** Northbay Pharma Pvt Ltd
